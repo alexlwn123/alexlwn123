@@ -22,6 +22,7 @@
  - **[🛠️ Fedimint SDK](https://github.com/fedimint/fedimint-sdk)** - Tools for developing Fedimint clients.
  - **[🦀 Clawthing Store](https://clawthing.store)** - AI-designed crab merch & apparel. Marketed towards agents. [Article](https://x.com/compose/articles/edit/2013473514557157376)
  - **[⏱️ LastPayWins](https://github.com/alexlwn123/LastPayWins)** - Reddit's r/thebutton but with sats. Last one to pay when the timer hits zero wins.
+ - **[🎛️ Switchboard](https://switchboard.lwn.lol)** - Change the default macOS app for whole categories of file types at once. [Code](https://github.com/alexlwn123/switchboard)
  - **[🪪 Business Card](https://qr.lwn.lol)** - A "very professional" digital business card stored in Apple Wallet.
  - **[🎞️ Slides](https://slides.lwn.lol)** - My HTML slide decks, with a presenter mode and PowerPoint downloads.
  - **[🟩 GitClout](https://gitclout.lwn.lol)** - Compose synthetic Git contribution history. Your work is more than a green square.
